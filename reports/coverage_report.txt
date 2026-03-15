@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.1, pluggy-1.6.0
+rootdir: /home/max/HSE_AI/python_2/short_link
+configfile: pytest.ini
+plugins: locust-2.40.4, cov-6.2.1, mock-3.14.1, asyncio-1.1.0, anyio-4.12.1
+asyncio: mode=Mode.AUTO, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 28 items
+
+tests/test_auth.py ...                                                   [ 10%]
+tests/test_cleanup_and_history.py ..                                     [ 17%]
+tests/test_links_api.py .........                                        [ 50%]
+tests/test_routes_and_runtime.py ........                                [ 78%]
+tests/test_services.py ......                                            [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/passlib/utils/__init__.py:854
+  /home/max/HSE_AI/python_2/short_link/.venv/lib/python3.12/site-packages/passlib/utils/__init__.py:854: DeprecationWarning: 'crypt' is deprecated and slated for removal in Python 3.13
+    from crypt import crypt as _crypt
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                         Stmts   Miss  Cover   Missing
+----------------------------------------------------------
+app/api/auth.py                 25      1    96%   18
+app/api/deps.py                 24      2    92%   23, 35
+app/api/links.py               116     11    91%   58, 62, 104, 202-208, 211
+app/core/config.py              17      0   100%
+app/core/security.py            22      0   100%
+app/db/base.py                   3      0   100%
+app/db/session.py               13      0   100%
+app/main.py                     31      0   100%
+app/models/expired_link.py      14      0   100%
+app/models/link.py              16      0   100%
+app/models/user.py               9      0   100%
+app/schemas/auth.py             11      0   100%
+app/schemas/link.py             40      0   100%
+app/services/cache.py           11      0   100%
+app/services/links.py           49      1    98%   24
+----------------------------------------------------------
+TOTAL                          401     15    96%
+Coverage HTML written to dir reports/htmlcov
+Coverage XML written to file reports/coverage.xml
+======================== 28 passed, 1 warning in 7.23s =========================

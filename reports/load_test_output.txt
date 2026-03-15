@@ -1,0 +1,23 @@
+[2026-03-15 14:37:11,711] max-HVY-WXX9/INFO/locust.main: Starting Locust 2.40.4
+[2026-03-15 14:37:11,711] max-HVY-WXX9/INFO/locust.main: Run time limit set to 20 seconds
+[2026-03-15 14:37:11,712] max-HVY-WXX9/INFO/locust.runners: Ramping to 10 users at a rate of 2.00 per second
+[2026-03-15 14:37:15,715] max-HVY-WXX9/INFO/locust.runners: All users spawned: {"ShortLinkUser": 10} (10 total users)
+[2026-03-15 14:37:31,219] max-HVY-WXX9/INFO/locust.main: --run-time limit reached, shutting down
+[2026-03-15 14:37:31,302] max-HVY-WXX9/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /api/links/{short_code}                                                       39     0(0.00%) |     14       7      21     17 |    2.01        0.00
+GET      GET /api/links/{short_code}/stats                                                 13     0(0.00%) |     12       3      67      7 |    0.67        0.00
+POST     POST /api/links/shorten                                                           36     0(0.00%) |     24      10      81     20 |    1.85        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        88     0(0.00%) |     18       3      81     18 |    4.53        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /api/links/{short_code}                                                            17     18     18     19     19     20     21     21     21     21     21     39
+GET      GET /api/links/{short_code}/stats                                                       7      8      8      9     10     68     68     68     68     68     68     13
+POST     POST /api/links/shorten                                                                20     21     22     22     58     68     82     82     82     82     82     36
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             18     19     20     21     22     58     68     82     82     82     82     88
+
